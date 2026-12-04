@@ -450,7 +450,7 @@ background:#e4f4ec;color:#2fa36b}
     el("e-cost").textContent = "€" + fmt(E.cost_meur, 1) + " M";
     el("ets-note").innerHTML =
       "<strong>A bill the whole fleet pays.</strong> At the reference price of €" + E.price_eur +
-      " per allowance, ETS-scoped CH₄ and N₂O add <strong>€" + fmt(E.cost_meur, 1) +
+      " per allowance (EEX auction clearing price, " + (E.price_date || "") + "), ETS-scoped CH₄ and N₂O add <strong>€" + fmt(E.cost_meur, 1) +
       " million a year</strong> from 2026 (GWP₁₀₀ AR5). Only " + E.lng_share_pct +
       "% of that CO₂eq comes from LNG carriers — they sail mostly outside ETS scope — so the " +
       "methane and N₂O bill lands across the entire fleet, not just the gas trade. Basis: the " +

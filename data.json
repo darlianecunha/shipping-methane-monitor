@@ -399,11 +399,13 @@
   "fumes_kg": 64
  },
  "ets2026": {
-  "price_eur": 80,
+  "price_eur": 83.92,
+  "price_date": "2026-12-03",
+  "price_source": "EEX EU ETS primary-market auction clearing price, 3 Dec 2026 (EUR/t)",
   "ch4_t": 30532,
   "n2o_t": 4816,
   "co2eq_mt": 2.13,
-  "cost_meur": 170.5,
+  "cost_meur": 178.8,
   "lng_share_pct": 15.5,
   "basis_year": 2024
  },
