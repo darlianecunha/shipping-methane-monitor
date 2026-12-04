@@ -43,7 +43,7 @@ The slip histogram shows CH₄ intensity of LNG carriers clustering on the EU de
 | Same ships, one year apart | Year-on-year table above, computed only on vessels present in both years |
 | Who owns the methane | The top 10 DoC holders concentrate 44.8% of all verified CH₄; LNG-fuelled passenger fleets rank alongside LNG-carrier operators |
 | Methane-slip fingerprint | 393 LNG carriers, median 17.3 kg CH₄ per tonne of fuel |
-| The 2026 ETS methane bill | ETS-scoped CH₄ (30,532 t) and N₂O (4,816 t) equal 2.13 Mt CO₂eq: €170.5 M per year at €80 per allowance, based on the 2024 file |
+| The 2026 ETS methane bill | ETS-scoped CH₄ (30,532 t) and N₂O (4,816 t) equal 2.13 Mt CO₂eq: €178.8 M per year at €83.92 per allowance (EEX auction clearing price, 3 December 2026), based on the 2024 file |
 
 ## Reproducing
 

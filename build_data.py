@@ -21,7 +21,8 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 DEFAULT_DIR = HERE.parent / "dados-europa" / "mrv_annual"
 GWP_CH4, GWP_N2O = 28, 265        # IPCC AR5, as used by the EU MRV/ETS
-ETS_PRICE = 80                    # EUR per EUA, reference value
+ETS_PRICE = 83.92                 # EUR per EUA: EEX auction clearing price, 3 Dec 2026
+ETS_PRICE_DATE = "2026-12-03"
 YEARS = (2024, 2025)
 
 PASSENGER = {"Passenger ship", "Passenger ship (Cruise Passenger ship)",
@@ -148,6 +149,8 @@ def aggregate(d: pd.DataFrame) -> dict:
         },
         "ets2026": {
             "price_eur": ETS_PRICE,
+            "price_date": ETS_PRICE_DATE,
+            "price_source": "EEX EU ETS primary-market auction clearing price, 3 Dec 2026 (EUR/t)",
             "ch4_t": round(ets_ch4_t), "n2o_t": round(ets_n2o_t),
             "co2eq_mt": round(ets_co2eq_mt, 2),
             "cost_meur": round(ets_co2eq_mt * ETS_PRICE, 1),
